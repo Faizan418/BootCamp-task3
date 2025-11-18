@@ -1,6 +1,6 @@
 import LoginForm from "./LoginForm";
 import BeforeAfterSlider from "../../components/authComponent/BeforeAfter";
-import { assets } from "../../assets/assets";
+// import { assets } from "../../assets/assets";
 
 export default function Login() {
   return (
